@@ -42,8 +42,8 @@ def _mnist():
 
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(
-        prog="nexus-ai-nano",
-        description="Nexus AI Nano: load a seed-coded MNIST digit model and (by default) "
+        prog="nexus-ai-sub-nano",
+        description="Nexus AI Sub Nano: load a seed-coded MNIST digit model and (by default) "
                     "score it on the official test set.",
     )
     sub = parser.add_subparsers(dest="cmd", required=True)
