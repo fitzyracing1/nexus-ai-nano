@@ -1,5 +1,5 @@
 # Copyright (c) 2026 Joshua Almeida
-"""subbit_lite: load the winning seed-coded MNIST models and run inference."""
+"""Nexus AI Nano: load the winning seed-coded MNIST models and run inference."""
 from .model import LiteModel, available_settings, load, predict
 
 __all__ = ["LiteModel", "available_settings", "load", "predict"]

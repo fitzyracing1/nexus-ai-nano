@@ -5,7 +5,7 @@
 Rebuilds weights from the trained MNIST MLP cached by subbit (or trains it
 the same way the sweep did: init seed 0, 3,000 Adam steps), compresses with
 each winning ``base_seed``, fine-tunes scales and biases for 600 steps, and
-writes ``subbit_lite/models/{setting}.sbl1`` plus ``manifest.json``.
+writes ``nexus_ai_nano/models/{setting}.sbl1`` plus ``manifest.json``.
 
 This script is how the shipped files were produced. It is not needed to load
 or run the package.
@@ -30,7 +30,7 @@ from subbit.data import load_mnist  # noqa: E402
 from subbit.nn import MLP, bit_report as subbit_bit_report  # noqa: E402
 from subbit.nn import compress, finetune_scales, train  # noqa: E402
 
-from subbit_lite.pack import bit_report, dumps_model  # noqa: E402
+from nexus_ai_nano.pack import bit_report, dumps_model  # noqa: E402
 
 # Winning rows from fitzyracing1/subbit-seeds LEADERBOARD.md (first sweep).
 WINNERS = [
@@ -99,7 +99,7 @@ def build_one(model, p, Xtr, ytr, Xte, yte, winner) -> dict:
         winner["setting"], model.sizes, cur, others,
         meta={"base_seed": winner["base_seed"], "ft_steps": FT_STEPS},
     )
-    out_dir = ROOT / "subbit_lite" / "models"
+    out_dir = ROOT / "nexus_ai_nano" / "models"
     out_dir.mkdir(parents=True, exist_ok=True)
     path = out_dir / f"{winner['setting']}.sbl1"
     path.write_bytes(blob)
@@ -112,7 +112,7 @@ def build_one(model, p, Xtr, ytr, Xte, yte, winner) -> dict:
         "scale_bits": winner["scale_bits"],
         "stages": winner["stages"],
         "ft_steps": FT_STEPS,
-        "file": f"subbit_lite/models/{winner['setting']}.sbl1",
+        "file": f"nexus_ai_nano/models/{winner['setting']}.sbl1",
         "file_bytes": len(blob),
         "stored_bits": int(ours["stored_bits"]),
         "stored_bytes": (ours["stored_bits"] + 7) // 8,
@@ -152,7 +152,7 @@ def main() -> int:
         "ft_seed": FT_SEED,
         "models": {r["setting"]: r for r in rows},
     }
-    path = ROOT / "subbit_lite" / "models" / "manifest.json"
+    path = ROOT / "nexus_ai_nano" / "models" / "manifest.json"
     path.write_text(json.dumps(manifest, indent=2) + "\n")
     print("wrote", path, flush=True)
     return 0
