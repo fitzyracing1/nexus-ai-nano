@@ -1,0 +1,146 @@
+{
+  "models": {
+    "image": {
+      "mode": "image",
+      "architecture": [
+        72,
+        192,
+        96,
+        10
+      ],
+      "block": 8,
+      "blocks_tried": [
+        32,
+        16,
+        8
+      ],
+      "val_exact_front_end_only": 0.48,
+      "val_exact_best_by_block": {
+        "32": 0.472,
+        "16": 0.496,
+        "8": 0.544
+      },
+      "seed_bits": 12,
+      "scale_bits": 4,
+      "stages": 1,
+      "ft_steps": 3000,
+      "ft_lr": 0.0003,
+      "train_steps": 15000,
+      "seeds_tried": 8,
+      "best_base_seed": 1,
+      "val_exact_fp32": 0.6,
+      "val_exact_seedcoded": 0.544,
+      "val_exact_by_seed": [
+        0.512,
+        0.544,
+        0.488,
+        0.504,
+        0.48,
+        0.504,
+        0.488,
+        0.488
+      ],
+      "file": "nexus_ai_sub_nano/ip/models/image.sbl1",
+      "file_bytes": 9048,
+      "stored_bytes": 8972,
+      "stored_bits": 71776,
+      "bits_per_weight": 2.1416721370173657,
+      "params": 33514,
+      "base_seed": 1
+    },
+    "header": {
+      "mode": "header",
+      "architecture": [
+        196,
+        256,
+        128,
+        64
+      ],
+      "block": 32,
+      "blocks_tried": [
+        32,
+        16
+      ],
+      "val_exact_front_end_only": 0.701375,
+      "val_exact_best_by_block": {
+        "32": 0.71475,
+        "16": 0.708
+      },
+      "seed_bits": 12,
+      "scale_bits": 4,
+      "stages": 1,
+      "ft_steps": 3000,
+      "ft_lr": 0.0003,
+      "train_steps": 12000,
+      "seeds_tried": 8,
+      "best_base_seed": 2,
+      "val_exact_fp32": 0.7255,
+      "val_exact_seedcoded": 0.71475,
+      "val_exact_by_seed": [
+        0.712,
+        0.709375,
+        0.71475,
+        0.71075,
+        0.71275,
+        0.711875,
+        0.710875,
+        0.711125
+      ],
+      "file": "nexus_ai_sub_nano/ip/models/header.sbl1",
+      "file_bytes": 6741,
+      "stored_bytes": 6664,
+      "stored_bits": 53312,
+      "bits_per_weight": 0.5821104122990916,
+      "params": 91584,
+      "base_seed": 2
+    },
+    "radio": {
+      "mode": "radio",
+      "architecture": [
+        97,
+        192,
+        96,
+        32
+      ],
+      "block": 32,
+      "blocks_tried": [
+        32,
+        16,
+        8
+      ],
+      "val_exact_front_end_only": 0.57375,
+      "val_exact_best_by_block": {
+        "32": 0.5815,
+        "16": 0.58425,
+        "8": 0.582
+      },
+      "seed_bits": 12,
+      "scale_bits": 4,
+      "stages": 1,
+      "ft_steps": 3000,
+      "ft_lr": 0.0003,
+      "train_steps": 12000,
+      "seeds_tried": 8,
+      "best_base_seed": 7,
+      "val_exact_fp32": 0.5955,
+      "val_exact_seedcoded": 0.5815,
+      "val_exact_by_seed": [
+        0.5745,
+        0.5795,
+        0.57175,
+        0.58125,
+        0.5755,
+        0.57525,
+        0.57925,
+        0.5815
+      ],
+      "file": "nexus_ai_sub_nano/ip/models/radio.sbl1",
+      "file_bytes": 3296,
+      "stored_bytes": 3220,
+      "stored_bits": 25760,
+      "bits_per_weight": 0.6368670886075949,
+      "params": 40448,
+      "base_seed": 7
+    }
+  }
+}

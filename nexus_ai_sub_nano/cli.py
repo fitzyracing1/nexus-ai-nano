@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+from pathlib import Path
 
 from .model import SETTINGS, LiteModel, available_settings, load, load_manifest
 
@@ -40,6 +41,30 @@ def _mnist():
     return Xte, yte
 
 
+def _run_ip(args) -> int:
+    from .ip import MODES, evaluate_mode, format_table
+    from .ip.evaluate import demo, dumps_results, load_task_model
+
+    modes = list(MODES) if args.mode == "all" else [args.mode]
+    results, md = [], []
+    for i, mode in enumerate(modes):
+        net = load_task_model(mode)
+        if args.demo:
+            print(demo(mode, net, args.seed, args.ip_dist))
+            print()
+            continue
+        res = evaluate_mode(mode, args.n, args.seed, args.ip_dist, net=net)
+        results.append(res)
+        print(format_table(res))
+        print()
+        md.append(f"### {mode}\n\n" + format_table(res, markdown=True))
+    if args.json and results:
+        Path(args.json).write_text(dumps_results(results))
+    if args.markdown and md:
+        Path(args.markdown).write_text("\n".join(md) + "\n")
+    return 0
+
+
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(
         prog="nexus-ai-sub-nano",
@@ -60,7 +85,26 @@ def main(argv=None) -> int:
 
     ls = sub.add_parser("list", help="list shipped models and their stored sizes")
 
+    ip = sub.add_parser(
+        "ip",
+        help="recover garbled IPv4 addresses from synthetic corrupted data",
+        description="Evaluate the IP-recovery models (header, radio, image) against "
+                    "their baselines on freshly generated synthetic data.",
+    )
+    ip.add_argument("--mode", default="all", choices=["header", "radio", "image", "all"])
+    ip.add_argument("-n", "--n", type=int, default=500,
+                    help="synthetic samples per table row (default 500)")
+    ip.add_argument("--seed", type=int, default=0, help="evaluation rng seed")
+    ip.add_argument("--ip-dist", default="mixed", choices=["mixed", "uniform"],
+                    help="mixed: half structured private/public ranges; uniform: no prior")
+    ip.add_argument("--demo", action="store_true",
+                    help="show one corrupted synthetic example and its recovery")
+    ip.add_argument("--json", metavar="PATH", help="also write the results as JSON")
+    ip.add_argument("--markdown", metavar="PATH", help="also write the results as Markdown")
+
     args = parser.parse_args(argv)
+    if args.cmd == "ip":
+        return _run_ip(args)
     if args.cmd == "list":
         manifest = load_manifest().get("models", {})
         print(f"{'setting':<8} {'seed':>6} {'block':>6} {'file_bytes':>12} "

@@ -1,0 +1,710 @@
+[
+  {
+    "mode": "header",
+    "ip_dist": "mixed",
+    "n": 2000,
+    "seed": 0,
+    "model": {
+      "file_bytes": 6741,
+      "stored_bytes": 6664,
+      "stored_bits": 53312,
+      "bits_per_weight": 0.5821104122990916,
+      "params": 91584,
+      "base_seed": 2
+    },
+    "rows": [
+      {
+        "group": "header",
+        "condition": "no corruption",
+        "raw": {
+          "exact": 1.0,
+          "octet": 1.0
+        },
+        "baseline": {
+          "exact": 1.0,
+          "octet": 1.0
+        },
+        "front_end": {
+          "exact": 1.0,
+          "octet": 1.0
+        },
+        "model": {
+          "exact": 0.99975,
+          "octet": 0.9999375
+        }
+      },
+      {
+        "group": "header",
+        "condition": "bit flips, BER 0.1%",
+        "raw": {
+          "exact": 0.97325,
+          "octet": 0.9933125
+        },
+        "baseline": {
+          "exact": 0.97425,
+          "octet": 0.993375
+        },
+        "front_end": {
+          "exact": 0.97325,
+          "octet": 0.9933125
+        },
+        "model": {
+          "exact": 0.974,
+          "octet": 0.9935
+        }
+      },
+      {
+        "group": "header",
+        "condition": "bit flips, BER 0.3%",
+        "raw": {
+          "exact": 0.90675,
+          "octet": 0.975875
+        },
+        "baseline": {
+          "exact": 0.905,
+          "octet": 0.97525
+        },
+        "front_end": {
+          "exact": 0.90675,
+          "octet": 0.975875
+        },
+        "model": {
+          "exact": 0.908,
+          "octet": 0.976125
+        }
+      },
+      {
+        "group": "header",
+        "condition": "bit flips, BER 1%",
+        "raw": {
+          "exact": 0.73575,
+          "octet": 0.924875
+        },
+        "baseline": {
+          "exact": 0.73425,
+          "octet": 0.9240625
+        },
+        "front_end": {
+          "exact": 0.73575,
+          "octet": 0.924875
+        },
+        "model": {
+          "exact": 0.736,
+          "octet": 0.9245
+        }
+      },
+      {
+        "group": "header",
+        "condition": "bit flips, BER 3%",
+        "raw": {
+          "exact": 0.3685,
+          "octet": 0.7794375
+        },
+        "baseline": {
+          "exact": 0.36725,
+          "octet": 0.7789375
+        },
+        "front_end": {
+          "exact": 0.3685,
+          "octet": 0.7794375
+        },
+        "model": {
+          "exact": 0.3725,
+          "octet": 0.7811875
+        }
+      },
+      {
+        "group": "header",
+        "condition": "burst, 4 bits",
+        "raw": {
+          "exact": 0.7845,
+          "octet": 0.931125
+        },
+        "baseline": {
+          "exact": 0.782,
+          "octet": 0.9305
+        },
+        "front_end": {
+          "exact": 0.7845,
+          "octet": 0.931125
+        },
+        "model": {
+          "exact": 0.78225,
+          "octet": 0.9305625
+        }
+      },
+      {
+        "group": "header",
+        "condition": "burst, 8 bits",
+        "raw": {
+          "exact": 0.7645,
+          "octet": 0.9065
+        },
+        "baseline": {
+          "exact": 0.7645,
+          "octet": 0.9065
+        },
+        "front_end": {
+          "exact": 0.7645,
+          "octet": 0.9065
+        },
+        "model": {
+          "exact": 0.756,
+          "octet": 0.9035625
+        }
+      },
+      {
+        "group": "header",
+        "condition": "burst, 16 bits",
+        "raw": {
+          "exact": 0.72125,
+          "octet": 0.8588125
+        },
+        "baseline": {
+          "exact": 0.72125,
+          "octet": 0.8588125
+        },
+        "front_end": {
+          "exact": 0.72125,
+          "octet": 0.8588125
+        },
+        "model": {
+          "exact": 0.71075,
+          "octet": 0.8543125
+        }
+      },
+      {
+        "group": "header",
+        "condition": "burst, 32 bits",
+        "raw": {
+          "exact": 0.61725,
+          "octet": 0.7640625
+        },
+        "baseline": {
+          "exact": 0.61725,
+          "octet": 0.7640625
+        },
+        "front_end": {
+          "exact": 0.61725,
+          "octet": 0.7640625
+        },
+        "model": {
+          "exact": 0.613,
+          "octet": 0.7604375
+        }
+      },
+      {
+        "group": "header",
+        "condition": "1 byte erased",
+        "raw": {
+          "exact": 0.8045,
+          "octet": 0.951125
+        },
+        "baseline": {
+          "exact": 1.0,
+          "octet": 1.0
+        },
+        "front_end": {
+          "exact": 1.0,
+          "octet": 1.0
+        },
+        "model": {
+          "exact": 0.99925,
+          "octet": 0.9998125
+        }
+      },
+      {
+        "group": "header",
+        "condition": "2 bytes erased",
+        "raw": {
+          "exact": 0.64925,
+          "octet": 0.9044375
+        },
+        "baseline": {
+          "exact": 0.64925,
+          "octet": 0.9044375
+        },
+        "front_end": {
+          "exact": 0.64925,
+          "octet": 0.9044375
+        },
+        "model": {
+          "exact": 0.68025,
+          "octet": 0.9134375
+        }
+      },
+      {
+        "group": "header",
+        "condition": "3 bytes erased",
+        "raw": {
+          "exact": 0.4825,
+          "octet": 0.84775
+        },
+        "baseline": {
+          "exact": 0.4825,
+          "octet": 0.84775
+        },
+        "front_end": {
+          "exact": 0.4825,
+          "octet": 0.84775
+        },
+        "model": {
+          "exact": 0.5315,
+          "octet": 0.864125
+        }
+      },
+      {
+        "group": "header",
+        "condition": "4 bytes erased",
+        "raw": {
+          "exact": 0.381,
+          "octet": 0.8025
+        },
+        "baseline": {
+          "exact": 0.381,
+          "octet": 0.8025
+        },
+        "front_end": {
+          "exact": 0.381,
+          "octet": 0.8025
+        },
+        "model": {
+          "exact": 0.43425,
+          "octet": 0.8228125
+        }
+      }
+    ]
+  },
+  {
+    "mode": "radio",
+    "ip_dist": "mixed",
+    "n": 2000,
+    "seed": 0,
+    "model": {
+      "file_bytes": 3296,
+      "stored_bytes": 3220,
+      "stored_bits": 25760,
+      "bits_per_weight": 0.6368670886075949,
+      "params": 40448,
+      "base_seed": 7
+    },
+    "rows": [
+      {
+        "group": "BPSK",
+        "condition": "AWGN 0 dB",
+        "baseline": {
+          "exact": 0.1095,
+          "octet": 0.579875
+        },
+        "front_end": {
+          "exact": 0.2285,
+          "octet": 0.69975
+        },
+        "model": {
+          "exact": 0.2895,
+          "octet": 0.7285
+        }
+      },
+      {
+        "group": "BPSK",
+        "condition": "AWGN 3 dB",
+        "baseline": {
+          "exact": 0.582,
+          "octet": 0.875
+        },
+        "front_end": {
+          "exact": 0.805,
+          "octet": 0.946875
+        },
+        "model": {
+          "exact": 0.805,
+          "octet": 0.947125
+        }
+      },
+      {
+        "group": "BPSK",
+        "condition": "AWGN 6 dB",
+        "baseline": {
+          "exact": 0.9535,
+          "octet": 0.98825
+        },
+        "front_end": {
+          "exact": 0.9895,
+          "octet": 0.997375
+        },
+        "model": {
+          "exact": 0.986,
+          "octet": 0.99625
+        }
+      },
+      {
+        "group": "BPSK",
+        "condition": "AWGN 9 dB",
+        "baseline": {
+          "exact": 0.999,
+          "octet": 0.99975
+        },
+        "front_end": {
+          "exact": 1.0,
+          "octet": 1.0
+        },
+        "model": {
+          "exact": 1.0,
+          "octet": 1.0
+        }
+      },
+      {
+        "group": "BPSK",
+        "condition": "6 dB + tone jammer a=0.8",
+        "baseline": {
+          "exact": 0.507,
+          "octet": 0.822
+        },
+        "front_end": {
+          "exact": 0.7475,
+          "octet": 0.915125
+        },
+        "model": {
+          "exact": 0.76,
+          "octet": 0.920125
+        }
+      },
+      {
+        "group": "BPSK",
+        "condition": "6 dB + tone jammer a=1.2",
+        "baseline": {
+          "exact": 0.1775,
+          "octet": 0.5365
+        },
+        "front_end": {
+          "exact": 0.5495,
+          "octet": 0.7315
+        },
+        "model": {
+          "exact": 0.556,
+          "octet": 0.757875
+        }
+      },
+      {
+        "group": "BPSK",
+        "condition": "6 dB + tone jammer a=1.6",
+        "baseline": {
+          "exact": 0.054,
+          "octet": 0.33
+        },
+        "front_end": {
+          "exact": 0.3775,
+          "octet": 0.594375
+        },
+        "model": {
+          "exact": 0.3985,
+          "octet": 0.626
+        }
+      },
+      {
+        "group": "BPSK",
+        "condition": "6 dB + burst 6% of frame",
+        "baseline": {
+          "exact": 0.853,
+          "octet": 0.961125
+        },
+        "front_end": {
+          "exact": 0.791,
+          "octet": 0.944
+        },
+        "model": {
+          "exact": 0.787,
+          "octet": 0.943
+        }
+      },
+      {
+        "group": "BPSK",
+        "condition": "6 dB + burst 12% of frame",
+        "baseline": {
+          "exact": 0.781,
+          "octet": 0.942
+        },
+        "front_end": {
+          "exact": 0.7475,
+          "octet": 0.9285
+        },
+        "model": {
+          "exact": 0.739,
+          "octet": 0.925875
+        }
+      },
+      {
+        "group": "BPSK",
+        "condition": "6 dB + burst 25% of frame",
+        "baseline": {
+          "exact": 0.666,
+          "octet": 0.904
+        },
+        "front_end": {
+          "exact": 0.654,
+          "octet": 0.89725
+        },
+        "model": {
+          "exact": 0.649,
+          "octet": 0.894875
+        }
+      },
+      {
+        "group": "QPSK",
+        "condition": "AWGN 0 dB",
+        "baseline": {
+          "exact": 0.0995,
+          "octet": 0.568125
+        },
+        "front_end": {
+          "exact": 0.23,
+          "octet": 0.699625
+        },
+        "model": {
+          "exact": 0.265,
+          "octet": 0.720625
+        }
+      },
+      {
+        "group": "QPSK",
+        "condition": "AWGN 3 dB",
+        "baseline": {
+          "exact": 0.5705,
+          "octet": 0.869125
+        },
+        "front_end": {
+          "exact": 0.8025,
+          "octet": 0.946875
+        },
+        "model": {
+          "exact": 0.8055,
+          "octet": 0.947625
+        }
+      },
+      {
+        "group": "QPSK",
+        "condition": "AWGN 6 dB",
+        "baseline": {
+          "exact": 0.94,
+          "octet": 0.98475
+        },
+        "front_end": {
+          "exact": 0.991,
+          "octet": 0.997625
+        },
+        "model": {
+          "exact": 0.985,
+          "octet": 0.996125
+        }
+      },
+      {
+        "group": "QPSK",
+        "condition": "AWGN 9 dB",
+        "baseline": {
+          "exact": 1.0,
+          "octet": 1.0
+        },
+        "front_end": {
+          "exact": 1.0,
+          "octet": 1.0
+        },
+        "model": {
+          "exact": 0.9995,
+          "octet": 0.999875
+        }
+      },
+      {
+        "group": "QPSK",
+        "condition": "6 dB + tone jammer a=0.8",
+        "baseline": {
+          "exact": 0.491,
+          "octet": 0.819125
+        },
+        "front_end": {
+          "exact": 0.7495,
+          "octet": 0.9115
+        },
+        "model": {
+          "exact": 0.7585,
+          "octet": 0.91975
+        }
+      },
+      {
+        "group": "QPSK",
+        "condition": "6 dB + tone jammer a=1.2",
+        "baseline": {
+          "exact": 0.1755,
+          "octet": 0.5385
+        },
+        "front_end": {
+          "exact": 0.5435,
+          "octet": 0.729375
+        },
+        "model": {
+          "exact": 0.5545,
+          "octet": 0.75875
+        }
+      },
+      {
+        "group": "QPSK",
+        "condition": "6 dB + tone jammer a=1.6",
+        "baseline": {
+          "exact": 0.0535,
+          "octet": 0.316625
+        },
+        "front_end": {
+          "exact": 0.3725,
+          "octet": 0.57675
+        },
+        "model": {
+          "exact": 0.3915,
+          "octet": 0.615
+        }
+      },
+      {
+        "group": "QPSK",
+        "condition": "6 dB + burst 6% of frame",
+        "baseline": {
+          "exact": 0.871,
+          "octet": 0.96675
+        },
+        "front_end": {
+          "exact": 0.801,
+          "octet": 0.94675
+        },
+        "model": {
+          "exact": 0.7985,
+          "octet": 0.945875
+        }
+      },
+      {
+        "group": "QPSK",
+        "condition": "6 dB + burst 12% of frame",
+        "baseline": {
+          "exact": 0.796,
+          "octet": 0.94525
+        },
+        "front_end": {
+          "exact": 0.7535,
+          "octet": 0.931
+        },
+        "model": {
+          "exact": 0.7485,
+          "octet": 0.93025
+        }
+      },
+      {
+        "group": "QPSK",
+        "condition": "6 dB + burst 25% of frame",
+        "baseline": {
+          "exact": 0.6505,
+          "octet": 0.90075
+        },
+        "front_end": {
+          "exact": 0.6675,
+          "octet": 0.902375
+        },
+        "model": {
+          "exact": 0.6555,
+          "octet": 0.899
+        }
+      }
+    ]
+  },
+  {
+    "mode": "image",
+    "ip_dist": "mixed",
+    "n": 2000,
+    "seed": 0,
+    "model": {
+      "file_bytes": 9048,
+      "stored_bytes": 8972,
+      "stored_bits": 71776,
+      "bits_per_weight": 2.1416721370173657,
+      "params": 33514,
+      "base_seed": 1
+    },
+    "rows": [
+      {
+        "group": "image",
+        "condition": "clean",
+        "baseline": {
+          "exact": 1.0,
+          "octet": 1.0
+        },
+        "model_argmax": {
+          "exact": 1.0,
+          "octet": 1.0
+        },
+        "model": {
+          "exact": 1.0,
+          "octet": 1.0
+        }
+      },
+      {
+        "group": "image",
+        "condition": "blur 0.5, noise 0.10",
+        "baseline": {
+          "exact": 1.0,
+          "octet": 1.0
+        },
+        "model_argmax": {
+          "exact": 0.998,
+          "octet": 0.9995
+        },
+        "model": {
+          "exact": 0.9995,
+          "octet": 0.999875
+        }
+      },
+      {
+        "group": "image",
+        "condition": "blur 0.8, noise 0.20",
+        "baseline": {
+          "exact": 0.033,
+          "octet": 0.425875
+        },
+        "model_argmax": {
+          "exact": 0.2425,
+          "octet": 0.698125
+        },
+        "model": {
+          "exact": 0.2935,
+          "octet": 0.7355
+        }
+      },
+      {
+        "group": "image",
+        "condition": "blur 1.0, noise 0.30, occlusion",
+        "baseline": {
+          "exact": 0.0,
+          "octet": 0.0465
+        },
+        "model_argmax": {
+          "exact": 0.001,
+          "octet": 0.151125
+        },
+        "model": {
+          "exact": 0.002,
+          "octet": 0.18575
+        }
+      },
+      {
+        "group": "image",
+        "condition": "blur 1.2, noise 0.40, occlusion",
+        "baseline": {
+          "exact": 0.0,
+          "octet": 0.010625
+        },
+        "model_argmax": {
+          "exact": 0.0,
+          "octet": 0.038875
+        },
+        "model": {
+          "exact": 0.0,
+          "octet": 0.057
+        }
+      }
+    ]
+  }
+]

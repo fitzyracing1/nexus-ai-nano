@@ -27,4 +27,4 @@ subbit-lite = "nexus_ai_sub_nano.cli:main"
 include = ["nexus_ai_sub_nano*"]
 
 [tool.setuptools.package-data]
-nexus_ai_sub_nano = ["models/*.sbl1", "models/manifest.json"]
+nexus_ai_sub_nano = ["models/*.sbl1", "models/manifest.json", "ip/models/*.sbl1", "ip/models/manifest.json"]

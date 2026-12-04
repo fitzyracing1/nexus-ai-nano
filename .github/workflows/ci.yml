@@ -16,3 +16,4 @@ jobs:
           python-version: ${{ matrix.python-version }}
       - run: pip install -e ".[test]"
       - run: pytest -q
+      - run: nexus-ai-sub-nano ip --mode all -n 50
