@@ -5,9 +5,9 @@ from __future__ import annotations
 import numpy as np
 import pytest
 
-from subbit_lite import LiteModel, available_settings, load, predict
-from subbit_lite.model import load_manifest
-from subbit_lite.pack import bit_report
+from nexus_ai_sub_nano import LiteModel, available_settings, load, predict
+from nexus_ai_sub_nano.model import load_manifest
+from nexus_ai_sub_nano.pack import bit_report
 
 # Leaderboard fine-tuned accuracies from fitzyracing1/subbit-seeds (percent).
 LEADERBOARD = {"0.53": 0.9701, "0.28": 0.9469, "0.09": 0.8804}

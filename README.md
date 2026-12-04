@@ -1,6 +1,6 @@
-# subbit-lite
+# Nexus AI Sub Nano
 
-Tiny encoded MNIST classifiers built from the winning seeds in
+Tiny MNIST digit models (not an LLM) rebuilt from the winning seeds in
 [fitzyracing1/subbit-seeds](https://github.com/fitzyracing1/subbit-seeds),
 using the [subbit](https://github.com/fitzyracing1/subbit) codec (weights
 stored as PRNG seeds plus a few scale bits, under 1 bit per weight).
@@ -32,7 +32,7 @@ for the sweep results. It does not change either project.
 ## Install
 
 ```bash
-pip install "subbit-lite @ git+https://github.com/fitzyracing1/subbit-lite.git@feat/lite-model"
+pip install git+https://github.com/fitzyracing1/nexus-ai-sub-nano
 ```
 
 Or, from a checkout of this branch:
@@ -47,7 +47,7 @@ That also installs `subbit` from GitHub, and `numpy`.
 
 ```python
 import numpy as np
-from subbit_lite import load, predict
+from nexus_ai_sub_nano import load, predict
 
 model = load("0.53")          # or "0.28", "0.09", or a path to a .sbl1 file
 X = np.random.rand(4, 784).astype(np.float32)   # pixels in [0, 1]
@@ -65,15 +65,18 @@ the values look like 8-bit pixels.
 ## Evaluate on MNIST
 
 ```bash
-subbit-lite list
-subbit-lite eval                 # all three settings
-subbit-lite eval --setting 0.53
-python -m subbit_lite eval --setting 0.09
+nexus-ai-sub-nano list
+nexus-ai-sub-nano eval                 # all three settings
+nexus-ai-sub-nano eval --setting 0.53
+python -m nexus_ai_sub_nano eval --setting 0.09
 ```
 
 The eval command downloads MNIST (11 MB) to `$SUBBIT_DATA` (default
 `~/.cache/subbit`) if needed, scores the 10,000-image test set, and prints
 accuracy, on-disk file size, stored size in bytes, and bits per weight.
+
+The previous `nexus-ai-nano` and `subbit-lite` commands are still installed
+as deprecated aliases for `nexus-ai-sub-nano`.
 
 ## What is in a `.sbl1` file
 
@@ -84,7 +87,7 @@ IEEE fp16. Loading calls `subbit.decode` to regenerate the random candidates
 from `PCG64([base_seed + layer_index, stage, block])` and multiply by the
 stored scales.
 
-The files in `subbit_lite/models/` were built with `scripts/build_models.py`
+The files in `nexus_ai_sub_nano/models/` were built with `scripts/build_models.py`
 from the cached sweep MLP. Re-running that script needs the same cache (or it
 will re-train the MLP for 3,000 steps) and writes new `.sbl1` files plus
 `manifest.json`.

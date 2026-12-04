@@ -3,9 +3,9 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "subbit-lite"
+name = "nexus-ai-sub-nano"
 version = "0.1.0"
-description = "Tiny encoded MNIST classifiers from winning subbit seeds, under 1 bit per weight"
+description = "Nexus AI Sub Nano: tiny MNIST digit models rebuilt from subbit seeds (not an LLM)"
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.9"
@@ -19,10 +19,12 @@ dependencies = [
 test = ["pytest"]
 
 [project.scripts]
-subbit-lite = "subbit_lite.cli:main"
+nexus-ai-sub-nano = "nexus_ai_sub_nano.cli:main"
+nexus-ai-nano = "nexus_ai_sub_nano.cli:main"
+subbit-lite = "nexus_ai_sub_nano.cli:main"
 
 [tool.setuptools.packages.find]
-include = ["subbit_lite"]
+include = ["nexus_ai_sub_nano*"]
 
 [tool.setuptools.package-data]
-subbit_lite = ["models/*.sbl1", "models/manifest.json"]
+nexus_ai_sub_nano = ["models/*.sbl1", "models/manifest.json"]

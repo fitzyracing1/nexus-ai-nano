@@ -11,7 +11,7 @@ from subbit.codec import decode
 
 from .pack import bit_report, loads_model
 
-MODELS_PACKAGE = "subbit_lite.models"
+MODELS_PACKAGE = "nexus_ai_sub_nano.models"
 SETTINGS = ("0.53", "0.28", "0.09")
 
 

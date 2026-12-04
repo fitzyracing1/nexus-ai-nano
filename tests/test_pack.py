@@ -6,7 +6,7 @@ import numpy as np
 import pytest
 from subbit.codec import SeedCode, encode
 
-from subbit_lite.pack import (
+from nexus_ai_sub_nano.pack import (
     bit_report,
     dumps_model,
     loads_model,
